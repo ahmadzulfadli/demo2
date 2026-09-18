@@ -22,7 +22,6 @@ public class Controller {
         Demo2Model demo2Model = new Demo2Model();
         demo2Model.setDemo3(demo3Model.getMessage());
         demo2Model.setDemo2("Hallo, from demo2");
-        System.out.println("Hallo dunia");
         log.info("get-demo2 - Data: {}", demo2Model);
         return ResponseEntity.ok(demo2Model);
     }
