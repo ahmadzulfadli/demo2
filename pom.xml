@@ -29,8 +29,11 @@
     <properties>
         <java.version>17</java.version>
         <jackson-bom.version>2.21.4</jackson-bom.version>
-        <netty.version>4.1.136.Final</netty.version>
-        <tomcat.version>10.1.55</tomcat.version>
+        <!-- Security overrides: stay on the 6.x / 10.1.x / 4.1.x / 1.15.x lines to avoid breaking major upgrades -->
+        <netty.version>4.1.137.Final</netty.version>
+        <tomcat.version>10.1.59</tomcat.version>
+        <spring-framework.version>6.2.19</spring-framework.version>
+        <micrometer.version>1.15.12</micrometer.version>
     </properties>
     <dependencies>
         <dependency>
